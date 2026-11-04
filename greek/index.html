@@ -1,6 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>
+(function() {
+  try {
+    var saved = JSON.parse(localStorage.getItem('dailyOrthodoxLifeAccessibilityV1') || 'null');
+    if (saved && saved.darkMode) {
+      document.documentElement.classList.add('oa-dark-boot');
+      document.documentElement.style.backgroundColor = '#17110f';
+      document.documentElement.style.colorScheme = 'dark';
+    }
+  } catch (e) {}
+})();
+</script>
 <meta charset="UTF-8" />
   <title>Greek Orthodox Calendar Today | Daily Orthodox Life</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />

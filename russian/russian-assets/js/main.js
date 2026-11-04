@@ -3,7 +3,19 @@ document.addEventListener("DOMContentLoaded", () => {
   const yearSpan = document.getElementById("year");
   if (yearSpan) yearSpan.textContent = new Date().getFullYear();
 
-  let currentCalendar = "julian"; // Old calendar by default
+  const CALENDAR_PREFERENCE_KEY = "dailyOrthodoxLifeCalendarV1";
+  const readCalendarPreference = () => {
+    try {
+      const saved = localStorage.getItem(CALENDAR_PREFERENCE_KEY);
+      return saved === "julian" || saved === "gregorian" ? saved : "gregorian";
+    } catch (_) {
+      return "gregorian";
+    }
+  };
+  const saveCalendarPreference = value => {
+    try { localStorage.setItem(CALENDAR_PREFERENCE_KEY, value); } catch (_) {}
+  };
+  let currentCalendar = readCalendarPreference(); // Gregorian on first visit, then remember the user's last choice.
   let currentDate = new Date();   // month shown in selector
   let selectedDate = new Date();  // day whose data is shown on the left
 
@@ -1005,6 +1017,7 @@ if (saintsListEl) {
       if (currentCalendar !== "julian") {
         withMainAnimation(async () => {
           currentCalendar = "julian";
+          saveCalendarPreference(currentCalendar);
           setToggleUI();
           updateMonthLabel();
           buildMonthGrid();
@@ -1019,6 +1032,7 @@ if (saintsListEl) {
       if (currentCalendar !== "gregorian") {
         withMainAnimation(async () => {
           currentCalendar = "gregorian";
+          saveCalendarPreference(currentCalendar);
           setToggleUI();
           updateMonthLabel();
           buildMonthGrid();

@@ -38,7 +38,7 @@
   document.querySelectorAll('.app-footer, .oa-site-footer').forEach(el => el.remove());
   const footer = document.createElement('footer');
   footer.className = 'oa-site-footer';
-  footer.innerHTML = `<span class="oa-site-footer-copyright">© 2026 Daily Orthodox Life · dailyorthodoxlife.com</span>`;
+  footer.innerHTML = `<span class="oa-site-footer-copyright">© 2026 Daily Orthodox Life · <a href="https://www.adrianheadley.com/">dailyorthodoxlife.com</a></span>`;
 
   const footerHost = document.querySelector('.app-shell') || document.querySelector('.reader-page') || document.querySelector('.oa-page') || document.body;
   footerHost.appendChild(footer);
@@ -83,6 +83,7 @@
       contrast: false,
       reduceMotion: false,
       underlineLinks: false,
+      darkMode: false,
       language: defaultLanguage
     };
 
@@ -109,9 +110,13 @@
       document.body.classList.toggle('oa-a11y-contrast', Boolean(settings.contrast));
       document.body.classList.toggle('oa-a11y-reduce-motion', Boolean(settings.reduceMotion));
       document.body.classList.toggle('oa-a11y-underline-links', Boolean(settings.underlineLinks));
+      document.body.classList.toggle('oa-a11y-dark', Boolean(settings.darkMode));
+      document.documentElement.style.colorScheme = settings.darkMode ? 'dark' : 'light';
       document.documentElement.lang = settings.language || defaultLanguage;
     };
     applySettings();
+    document.documentElement.classList.remove('oa-dark-boot');
+    document.documentElement.style.removeProperty('background-color');
 
     const writeTranslateCookie = language => {
       const code = supportedCodes.has(language) ? language : defaultLanguage;
@@ -290,7 +295,7 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2.2"/><path d="M5 9h14M12 9v5M12 14l-4 6M12 14l4 6"/></svg>
       </button>
       <section class="oa-accessibility-panel" aria-label="Accessibility and language options" hidden>
-        <header><strong>Accessibility</strong><button class="oa-accessibility-close" type="button" aria-label="Close accessibility options">×</button></header>
+        <header><strong>Accessibility</strong></header>
         <div class="oa-a11y-field oa-a11y-language-field">
           <span>Language</span>
           <button class="oa-a11y-language-button" data-a11y-language-button type="button" aria-haspopup="listbox" aria-expanded="false"></button>
@@ -300,6 +305,7 @@
         </div>
         <label class="oa-a11y-field"><span>Text size</span><select data-a11y-font><option value="0.9">90%</option><option value="1">100%</option><option value="1.15">115%</option><option value="1.3">130%</option></select></label>
         <label class="oa-a11y-switch"><span>High contrast</span><input type="checkbox" data-a11y-contrast /></label>
+        <label class="oa-a11y-switch"><span>Dark mode</span><input type="checkbox" data-a11y-dark /></label>
         <label class="oa-a11y-switch"><span>Reduce motion</span><input type="checkbox" data-a11y-motion /></label>
         <label class="oa-a11y-switch"><span>Underline links</span><input type="checkbox" data-a11y-links /></label>
         <button class="oa-a11y-reset" type="button">Reset accessibility</button>
@@ -318,11 +324,11 @@
 
     const toggle = shell.querySelector('.oa-accessibility-toggle');
     const panel = shell.querySelector('.oa-accessibility-panel');
-    const close = shell.querySelector('.oa-accessibility-close');
     const languageButton = shell.querySelector('[data-a11y-language-button]');
     const languageMenu = shell.querySelector('[data-a11y-language-menu]');
     const font = shell.querySelector('[data-a11y-font]');
     const contrast = shell.querySelector('[data-a11y-contrast]');
+    const dark = shell.querySelector('[data-a11y-dark]');
     const motion = shell.querySelector('[data-a11y-motion]');
     const links = shell.querySelector('[data-a11y-links]');
     const reset = shell.querySelector('.oa-a11y-reset');
@@ -339,6 +345,7 @@
     syncLanguageUi();
     font.value = String(settings.fontScale || 1);
     contrast.checked = Boolean(settings.contrast);
+    dark.checked = Boolean(settings.darkMode);
     motion.checked = Boolean(settings.reduceMotion);
     links.checked = Boolean(settings.underlineLinks);
 
@@ -358,8 +365,11 @@
       if (!show) showLanguageMenu(false);
     };
 
-    toggle.addEventListener('click', () => showPanel(panel.hidden));
-    close.addEventListener('click', () => showPanel(false));
+    toggle.addEventListener('click', event => {
+      event.stopPropagation();
+      showPanel(panel.hidden);
+    });
+
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape' && !panel.hidden) showPanel(false);
     });
@@ -371,9 +381,17 @@
     languageMenu?.querySelectorAll('[data-language-code]').forEach(button => {
       button.addEventListener('click', () => setLanguage(button.dataset.languageCode));
     });
+
     document.addEventListener('click', event => {
-      if (!languageMenu || languageMenu.hidden) return;
-      if (!languageMenu.contains(event.target) && !languageButton?.contains(event.target)) showLanguageMenu(false);
+      if (languageMenu && !languageMenu.hidden &&
+          !languageMenu.contains(event.target) &&
+          !languageButton?.contains(event.target)) {
+        showLanguageMenu(false);
+      }
+
+      if (!panel.hidden && !shell.contains(event.target)) {
+        showPanel(false);
+      }
     });
 
     font.addEventListener('change', () => {
@@ -383,6 +401,11 @@
     });
     contrast.addEventListener('change', () => {
       settings.contrast = contrast.checked;
+      saveSettings();
+      applySettings();
+    });
+    dark.addEventListener('change', () => {
+      settings.darkMode = dark.checked;
       saveSettings();
       applySettings();
     });
@@ -411,6 +434,7 @@
       syncLanguageUi();
       font.value = '1';
       contrast.checked = false;
+      dark.checked = false;
       motion.checked = false;
       links.checked = false;
     });
@@ -430,6 +454,11 @@
       settings = readSettings();
       applySettings();
       syncLanguageUi();
+      font.value = String(settings.fontScale || 1);
+      contrast.checked = Boolean(settings.contrast);
+      dark.checked = Boolean(settings.darkMode);
+      motion.checked = Boolean(settings.reduceMotion);
+      links.checked = Boolean(settings.underlineLinks);
 
       // BFCache can restore old DOM, so enforce exactly one control again.
       document.querySelectorAll('.oa-accessibility').forEach((el, index) => {

@@ -1,3 +1,12 @@
+
+
+/* Dark-mode pre-paint bridge: prevents a white flash between page loads. */
+html.oa-dark-boot,
+html.oa-dark-boot body {
+  background-color: #17110f !important;
+  color-scheme: dark;
+}
+
 :root {
   --oa-bg: #f7f4ee;
   --oa-surface: #fffdf9;
@@ -6543,4 +6552,815 @@ body.app-bible-page .oa-accessibility-row > .oa-accessibility {
   .oa-player.is-visible:not(.is-minimized) .oa-player-minimise {
     right: 41px !important;
   }
+}
+
+
+/* =========================================================
+   User-requested persistent dark accessibility mode
+   ========================================================= */
+
+body.oa-a11y-dark {
+  --oa-bg: #17110f;
+  --oa-surface: #211816;
+  --oa-surface-2: #2b201d;
+  --oa-ink: #f7f0e8;
+  --oa-muted: #c5b8aa;
+  --oa-line: rgba(220, 184, 118, .20);
+  --oa-gold: #d1a04b;
+  --oa-gold-2: #e0b966;
+  --oa-gold-soft: #352719;
+  --oa-deep: #100c0b;
+  --oa-red: #c97878;
+  --oa-green: #82b996;
+
+  /* Calendar and reader variables */
+  --bg-page: #17110f;
+  --bg-surface: #211816;
+  --bg-elevated: #251b18;
+  --bg-muted: #30231f;
+  --border-soft: #5d493e;
+  --border-strong: #8a6c52;
+  --ink-main: #f7f0e8;
+  --ink-soft: #d5c7b9;
+  --ink-muted: #aa9887;
+  --accent: #d1a04b;
+  --accent-soft: #3a2b1c;
+  --accent-strong: #efc979;
+  --fast-green: #8cc49d;
+  --fast-bg: #1b2d22;
+  --danger: #ef9292;
+  --gold: #d1a04b;
+
+  --page: #17110f;
+  --paper: #211816;
+  --ink: #f7f0e8;
+  --muted: #c5b8aa;
+  --line: rgba(220, 184, 118, .24);
+  --toolbar: rgba(33, 24, 22, .96);
+
+  background-color: #17110f !important;
+  color: #f7f0e8 !important;
+}
+
+body.oa-a11y-dark.orthodox-app,
+body.oa-a11y-dark.app-page {
+  background-color: #17110f !important;
+  color: var(--oa-ink) !important;
+}
+
+body.oa-a11y-dark.app-calendar-page {
+  background-color: #120d0c !important;
+  background-blend-mode: multiply !important;
+}
+
+body.oa-a11y-dark .app-shell {
+  background: radial-gradient(circle at 0 0, #2a1d19, #1d1513 58%, #17110f) !important;
+  border-color: rgba(220, 184, 118, .22) !important;
+  color: var(--ink-main, var(--oa-ink)) !important;
+}
+
+body.oa-a11y-dark .app-header {
+  background: linear-gradient(135deg, rgba(42,29,25,.98), rgba(27,19,17,.98)) !important;
+  border-color: rgba(220, 184, 118, .20) !important;
+}
+
+body.oa-a11y-dark .today-panel,
+body.oa-a11y-dark .right-panel section,
+body.oa-a11y-dark .reading-card,
+body.oa-a11y-dark .oa-feature-card,
+body.oa-a11y-dark .oa-prayer-card,
+body.oa-a11y-dark .oa-prayer-card-button,
+body.oa-a11y-dark .oa-track,
+body.oa-a11y-dark .oa-track-group,
+body.oa-a11y-dark .oa-modal-panel,
+body.oa-a11y-dark .page-text-content {
+  background: var(--oa-surface, #211816) !important;
+  color: var(--oa-ink, #f7f0e8) !important;
+  border-color: var(--oa-line, rgba(220,184,118,.20)) !important;
+}
+
+body.oa-a11y-dark .oa-modal-text,
+body.oa-a11y-dark .reader-page,
+body.oa-a11y-dark .reader-header,
+body.oa-a11y-dark .reader-status,
+body.oa-a11y-dark .reading-ref,
+body.oa-a11y-dark .saint-name,
+body.oa-a11y-dark .fast-main,
+body.oa-a11y-dark .feast-name {
+  color: var(--oa-ink, #f7f0e8) !important;
+}
+
+body.oa-a11y-dark .oa-simple-hero p,
+body.oa-a11y-dark .oa-feature-card-body p,
+body.oa-a11y-dark .oa-prayer-preview,
+body.oa-a11y-dark .oa-track span,
+body.oa-a11y-dark .oa-track-type,
+body.oa-a11y-dark .reader-subtitle,
+body.oa-a11y-dark .saint-description,
+body.oa-a11y-dark .feast-description,
+body.oa-a11y-dark .fast-text,
+body.oa-a11y-dark .panel-sub,
+body.oa-a11y-dark .notes-list,
+body.oa-a11y-dark .reading-body,
+body.oa-a11y-dark .muted,
+body.oa-a11y-dark .meta-date,
+body.oa-a11y-dark .month-grid,
+body.oa-a11y-dark .month-grid th {
+  color: var(--oa-muted, #c5b8aa) !important;
+}
+
+body.oa-a11y-dark .oa-dock {
+  background: rgba(28, 20, 18, .96) !important;
+  border-color: rgba(220, 184, 118, .18) !important;
+  box-shadow: 0 16px 44px rgba(0,0,0,.34) !important;
+}
+
+body.oa-a11y-dark .oa-dock-link {
+  color: #b8aa9d !important;
+}
+
+body.oa-a11y-dark .oa-dock-link.is-active {
+  color: var(--oa-gold) !important;
+  background: var(--oa-gold-soft) !important;
+}
+
+body.oa-a11y-dark .oa-icon-button,
+body.oa-a11y-dark .oa-pill-button,
+body.oa-a11y-dark .hymn-secondary-btn,
+body.oa-a11y-dark .month-nav button,
+body.oa-a11y-dark .calendar-toggle-group,
+body.oa-a11y-dark .meta-chip,
+body.oa-a11y-dark .subscribe-row .subscribe-link {
+  background: #2b201d !important;
+  color: var(--oa-ink, #f7f0e8) !important;
+  border-color: rgba(220,184,118,.20) !important;
+}
+
+body.oa-a11y-dark .calendar-toggle-btn {
+  color: var(--ink-soft) !important;
+}
+
+body.oa-a11y-dark .calendar-toggle-btn.active,
+body.oa-a11y-dark .month-day-today .month-day-inner,
+body.oa-a11y-dark .month-day-selected .month-day-inner {
+  background: #3a2b1c !important;
+  color: #efc979 !important;
+  border-color: #b88736 !important;
+}
+
+body.oa-a11y-dark .month-day-inner:hover,
+body.oa-a11y-dark .oa-track:hover,
+body.oa-a11y-dark .oa-track.is-playing,
+body.oa-a11y-dark .oa-prayer-card:hover,
+body.oa-a11y-dark .oa-prayer-card-button:hover,
+body.oa-a11y-dark .oa-prayer-card-button:focus-visible {
+  background: #30231f !important;
+}
+
+body.oa-a11y-dark .feast-rank {
+  background: #3a2b1c !important;
+  color: #efc979 !important;
+  border-color: rgba(209,160,75,.55) !important;
+}
+
+body.oa-a11y-dark .fast-pill {
+  background: #1b2d22 !important;
+  color: #9bd0aa !important;
+}
+
+body.oa-a11y-dark .oa-accessibility-toggle {
+  background: rgba(33,24,22,.95) !important;
+  color: var(--oa-gold) !important;
+  border-color: rgba(220,184,118,.25) !important;
+}
+
+body.oa-a11y-dark .oa-accessibility-panel,
+body.oa-a11y-dark .oa-a11y-language-menu {
+  background: #211816 !important;
+  color: #f7f0e8 !important;
+  border-color: rgba(220,184,118,.22) !important;
+  box-shadow: 0 16px 38px rgba(0,0,0,.38) !important;
+}
+
+body.oa-a11y-dark .oa-accessibility-close,
+body.oa-a11y-dark .oa-a11y-reset {
+  color: #e0b966 !important;
+}
+
+body.oa-a11y-dark .oa-a11y-field,
+body.oa-a11y-dark .oa-a11y-switch {
+  border-color: rgba(220,184,118,.14) !important;
+}
+
+body.oa-a11y-dark .oa-a11y-field select,
+body.oa-a11y-dark .oa-a11y-language-button,
+body.oa-a11y-dark .oa-a11y-language-menu button,
+body.oa-a11y-dark .reader-toolbar button,
+body.oa-a11y-dark .reader-toolbar select,
+body.oa-a11y-dark .reader-toolbar input {
+  background: #2b201d !important;
+  color: #f7f0e8 !important;
+  border-color: rgba(220,184,118,.22) !important;
+}
+
+body.oa-a11y-dark .oa-a11y-language-menu button:hover,
+body.oa-a11y-dark .oa-a11y-language-menu button:focus-visible,
+body.oa-a11y-dark .oa-a11y-language-menu button.is-selected,
+body.oa-a11y-dark .reader-toolbar button:hover {
+  background: #3a2b1c !important;
+}
+
+body.oa-a11y-dark .reader-toolbar .icon-tool.is-active,
+body.oa-a11y-dark .reader-toolbar .icon-tool[aria-pressed="true"] {
+  background: #3a2b1c !important;
+  color: #efc979 !important;
+  border-color: #b88736 !important;
+}
+
+body.oa-a11y-dark .oa-site-footer {
+  color: var(--oa-muted) !important;
+  border-color: rgba(220,184,118,.16) !important;
+}
+
+.oa-site-footer-copyright a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.oa-site-footer-copyright a:hover,
+.oa-site-footer-copyright a:focus-visible {
+  color: var(--oa-gold, #a7772f);
+}
+
+/* =========================================================
+   Dark mode contrast polish
+   Keeps the light theme unchanged.
+   ========================================================= */
+
+body.oa-a11y-dark {
+  --oa-ink: #f7f1e9;
+  --oa-muted: #d6c9bc;
+  --oa-line: rgba(238, 199, 119, .16);
+  --oa-gold: #f0c66f;
+  --oa-gold-2: #f5d492;
+  --oa-gold-soft: rgba(240, 198, 111, .10);
+  --ink-main: #f7f1e9;
+  --ink-soft: #e1d5ca;
+  --ink-muted: #c6b6a8;
+  --accent: #f0c66f;
+  --accent-soft: rgba(240, 198, 111, .10);
+  --accent-strong: #f7d99a;
+  --gold: #f0c66f;
+}
+
+body.oa-a11y-dark .oa-dock {
+  border: 0 !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .24) !important;
+}
+body.oa-a11y-dark .oa-dock-link,
+body.oa-a11y-dark .oa-dock-link + .oa-dock-link {
+  border: 0 !important;
+  color: #c8bcb1 !important;
+}
+body.oa-a11y-dark .oa-dock-link.is-active {
+  color: #f0c66f !important;
+  background: transparent !important;
+}
+body.oa-a11y-dark .oa-dock-link:hover,
+body.oa-a11y-dark .oa-dock-link:focus-visible {
+  color: #f6d994 !important;
+  background: rgba(240, 198, 111, .06) !important;
+}
+@media (max-width: 1119px) {
+  body.oa-a11y-dark .oa-dock {
+    border: 0 !important;
+    border-top: 0 !important;
+  }
+}
+
+body.oa-a11y-dark .oa-section-title,
+body.oa-a11y-dark .oa-simple-hero h1,
+body.oa-a11y-dark .oa-feature-card-body h3,
+body.oa-a11y-dark .oa-prayer-card h3,
+body.oa-a11y-dark .oa-prayer-card-copy strong,
+body.oa-a11y-dark .oa-track-copy strong,
+body.oa-a11y-dark .oa-track-group-head h3,
+body.oa-a11y-dark .oa-brand-copy strong,
+body.oa-a11y-dark .reader-title,
+body.oa-a11y-dark .reader-header h1,
+body.oa-a11y-dark .reader-header h2 {
+  color: #f7f1e9 !important;
+}
+
+body.oa-a11y-dark .oa-section-subtitle,
+body.oa-a11y-dark .oa-simple-hero p,
+body.oa-a11y-dark .oa-feature-card-body p,
+body.oa-a11y-dark .oa-prayer-preview,
+body.oa-a11y-dark .oa-track span,
+body.oa-a11y-dark .oa-track-type,
+body.oa-a11y-dark .oa-brand-copy span,
+body.oa-a11y-dark .reader-subtitle,
+body.oa-a11y-dark .saint-description,
+body.oa-a11y-dark .feast-description,
+body.oa-a11y-dark .fast-text,
+body.oa-a11y-dark .panel-sub,
+body.oa-a11y-dark .notes-list,
+body.oa-a11y-dark .reading-body,
+body.oa-a11y-dark .muted {
+  color: #d6c9bc !important;
+}
+
+body.oa-a11y-dark .oa-eyebrow,
+body.oa-a11y-dark .oa-section-link,
+body.oa-a11y-dark .oa-prayer-card .oa-category,
+body.oa-a11y-dark .oa-prayer-card-copy .oa-category,
+body.oa-a11y-dark .oa-track-group-count,
+body.oa-a11y-dark .oa-listen-page .oa-section-link,
+body.oa-a11y-dark .oa-accessibility-toggle,
+body.oa-a11y-dark .oa-accessibility-close,
+body.oa-a11y-dark .oa-a11y-reset {
+  color: #f0c66f !important;
+}
+
+body.oa-a11y-dark.app-calendar-page .section-heading,
+body.oa-a11y-dark.app-calendar-page .panel-header h3 {
+  color: #f7f1e9 !important;
+}
+body.oa-a11y-dark.app-calendar-page .panel-sub,
+body.oa-a11y-dark.app-calendar-page .today-label-date,
+body.oa-a11y-dark.app-calendar-page .reading-body,
+body.oa-a11y-dark.app-calendar-page .prayer-body {
+  color: #d6c9bc !important;
+}
+body.oa-a11y-dark.app-calendar-page .saint-name,
+body.oa-a11y-dark.app-calendar-page .fast-name,
+body.oa-a11y-dark.app-calendar-page .fast-main,
+body.oa-a11y-dark.app-calendar-page .feast-name,
+body.oa-a11y-dark.app-calendar-page .reading-ref,
+body.oa-a11y-dark.app-calendar-page .prayer-category-name,
+body.oa-a11y-dark.app-calendar-page .prayer-title {
+  color: #f7f1e9 !important;
+}
+body.oa-a11y-dark.app-calendar-page .today-label-prefix,
+body.oa-a11y-dark.app-calendar-page .liturgical-control-label,
+body.oa-a11y-dark.app-calendar-page .reading-type,
+body.oa-a11y-dark.app-calendar-page .reading-toggle,
+body.oa-a11y-dark.app-calendar-page .prayer-toggle {
+  color: #f0c66f !important;
+}
+body.oa-a11y-dark.app-calendar-page .reading-card:hover {
+  background: rgba(240, 198, 111, .055) !important;
+}
+body.oa-a11y-dark.app-calendar-page .reading-body,
+body.oa-a11y-dark.app-calendar-page .prayer-body {
+  background: rgba(246, 224, 185, .045) !important;
+  border-left-color: rgba(240, 198, 111, .58) !important;
+}
+
+body.oa-a11y-dark.app-calendar-page .section-heading::before,
+body.oa-a11y-dark.app-calendar-page .panel-header h3::before {
+  background-image: none !important;
+  background-color: #f0c66f !important;
+  -webkit-mask: url("../icons/orthodox-cross.svg") center / contain no-repeat;
+  mask: url("../icons/orthodox-cross.svg") center / contain no-repeat;
+  filter: none !important;
+  opacity: 1 !important;
+}
+body.oa-a11y-dark .liturgical-ornament-cross,
+body.oa-a11y-dark .oa-prayer-cross {
+  filter: sepia(1) saturate(2.2) brightness(1.55) !important;
+  opacity: 1 !important;
+}
+
+body.oa-a11y-dark .today-panel,
+body.oa-a11y-dark .right-panel section,
+body.oa-a11y-dark .reading-card,
+body.oa-a11y-dark .oa-feature-card,
+body.oa-a11y-dark .oa-prayer-card,
+body.oa-a11y-dark .oa-prayer-card-button,
+body.oa-a11y-dark .oa-track,
+body.oa-a11y-dark .oa-track-group {
+  border-color: rgba(240, 198, 111, .10) !important;
+}
+
+body.oa-a11y-dark .oa-site-footer,
+body.oa-a11y-dark .oa-site-footer-copyright {
+  color: #c9bbaf !important;
+}
+body.oa-a11y-dark .oa-site-footer-copyright a:hover,
+body.oa-a11y-dark .oa-site-footer-copyright a:focus-visible {
+  color: #f0c66f !important;
+}
+
+/* =========================================================
+   Dark mode readability polish, prayer links and play controls
+   ========================================================= */
+
+/* Calendar prayer gateway: keep every link clearly readable in dark mode. */
+body.oa-a11y-dark.app-calendar-page .calendar-prayer-links a,
+body.oa-a11y-dark.app-calendar-page .calendar-prayer-links a > span,
+body.oa-a11y-dark.app-calendar-page .calendar-prayer-links a > span:last-child {
+  color: #eadfd4 !important;
+  opacity: 1 !important;
+}
+
+body.oa-a11y-dark.app-calendar-page .calendar-prayer-links a {
+  border-bottom-color: rgba(240, 198, 111, .16) !important;
+}
+
+body.oa-a11y-dark.app-calendar-page .calendar-prayer-links a::after {
+  color: #f0c66f !important;
+  opacity: .9 !important;
+}
+
+body.oa-a11y-dark.app-calendar-page .calendar-prayer-links a:hover,
+body.oa-a11y-dark.app-calendar-page .calendar-prayer-links a:focus-visible,
+body.oa-a11y-dark.app-calendar-page .calendar-prayer-links a:hover > span,
+body.oa-a11y-dark.app-calendar-page .calendar-prayer-links a:focus-visible > span {
+  color: #f6d994 !important;
+}
+
+body.oa-a11y-dark.app-calendar-page .calendar-prayer-links .calendar-prayer-all,
+body.oa-a11y-dark.app-calendar-page .calendar-prayer-links .calendar-prayer-all > span {
+  color: #f0c66f !important;
+  font-weight: 700 !important;
+}
+
+/* Listen page play controls: use a dark liturgical button with a bright gold
+   play symbol instead of the pale light-theme circle. */
+body.oa-a11y-dark .oa-track-play {
+  background: #35261f !important;
+  color: #f4cc76 !important;
+  border: 1px solid rgba(244, 204, 118, .34) !important;
+  box-shadow: inset 0 0 0 1px rgba(255, 228, 166, .035) !important;
+}
+
+body.oa-a11y-dark .oa-track:hover .oa-track-play,
+body.oa-a11y-dark .oa-track:focus-visible .oa-track-play,
+body.oa-a11y-dark .oa-track.is-playing .oa-track-play {
+  background: #46311f !important;
+  color: #ffe0a0 !important;
+  border-color: rgba(255, 215, 135, .58) !important;
+}
+
+body.oa-a11y-dark .oa-track-play svg {
+  color: inherit !important;
+  fill: currentColor !important;
+  opacity: 1 !important;
+}
+
+/* Featured play button on the Listen hero follows the same dark palette. */
+body.oa-a11y-dark .oa-audio-hero .oa-primary,
+body.oa-a11y-dark .oa-listen-page .oa-primary {
+  background: #3b2a20 !important;
+  color: #f7d58d !important;
+  border-color: rgba(247, 213, 141, .34) !important;
+}
+
+body.oa-a11y-dark .oa-audio-hero .oa-primary:hover,
+body.oa-a11y-dark .oa-audio-hero .oa-primary:focus-visible,
+body.oa-a11y-dark .oa-listen-page .oa-primary:hover,
+body.oa-a11y-dark .oa-listen-page .oa-primary:focus-visible {
+  background: #4a3422 !important;
+  color: #ffe3a8 !important;
+}
+
+
+/* =========================================================
+   Dark mode border polish + accessibility panel behaviour
+   ========================================================= */
+
+/* In dark mode, structure should come from spacing and surface tone rather
+   than visible outlines. This mirrors the light theme's near-borderless feel. */
+body.oa-a11y-dark {
+  --oa-line: rgba(240, 198, 111, .045);
+}
+
+body.oa-a11y-dark .oa-prayer-card,
+body.oa-a11y-dark .oa-prayer-card-button,
+body.oa-a11y-dark .oa-track,
+body.oa-a11y-dark .oa-track-group,
+body.oa-a11y-dark .oa-feature-card,
+body.oa-a11y-dark .today-panel,
+body.oa-a11y-dark .right-panel section,
+body.oa-a11y-dark .reading-card {
+  border-color: transparent !important;
+}
+
+body.oa-a11y-dark .oa-prayer-grid .oa-prayer-card + .oa-prayer-card,
+body.oa-a11y-dark .oa-prayer-card-button + .oa-prayer-card-button {
+  border-top-color: transparent !important;
+}
+
+body.oa-a11y-dark .oa-filter-chip {
+  border-color: rgba(240, 198, 111, .075) !important;
+}
+
+body.oa-a11y-dark .oa-search,
+body.oa-a11y-dark .oa-a11y-field select,
+body.oa-a11y-dark .oa-a11y-language-button,
+body.oa-a11y-dark .reader-toolbar,
+body.oa-a11y-dark .reader-toolbar button,
+body.oa-a11y-dark .reader-toolbar select,
+body.oa-a11y-dark .reader-toolbar input {
+  border-color: rgba(240, 198, 111, .065) !important;
+}
+
+body.oa-a11y-dark .oa-search:focus,
+body.oa-a11y-dark .oa-a11y-language-button:focus-visible,
+body.oa-a11y-dark .reader-toolbar button:focus-visible,
+body.oa-a11y-dark .reader-toolbar select:focus-visible {
+  border-color: rgba(240, 198, 111, .28) !important;
+}
+
+/* Remove the stronger horizontal separators that are much more noticeable
+   against the dark prayer surfaces. */
+body.oa-a11y-dark .oa-prayer-card,
+body.oa-a11y-dark .oa-prayer-card-button {
+  box-shadow: none !important;
+}
+
+/* Accessibility no longer has an internal close button. */
+.oa-accessibility-panel header {
+  justify-content: flex-start !important;
+}
+
+/* On the Bible page, the accessibility control and its menu must sit above
+   the reader toolbar so toolbar icons cannot show through the panel. */
+body.app-bible-page .oa-accessibility-row {
+  position: relative !important;
+  z-index: 120 !important;
+}
+
+body.app-bible-page .oa-accessibility-row > .oa-accessibility {
+  position: relative !important;
+  z-index: 121 !important;
+}
+
+body.app-bible-page .oa-accessibility-panel {
+  z-index: 122 !important;
+}
+
+body.app-bible-page .reader-toolbar {
+  z-index: 8 !important;
+}
+
+
+/* =========================================================
+   Dark mode surface blending + calendar month contrast
+   ========================================================= */
+
+/* Prayer library should blend into the page exactly as the light theme does.
+   No darker list panel, row surface, or separator colour. */
+body.oa-a11y-dark .oa-prayer-grid,
+body.oa-a11y-dark .oa-prayer-row,
+body.oa-a11y-dark .oa-prayer-card,
+body.oa-a11y-dark .oa-prayer-card-button {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+body.oa-a11y-dark .oa-prayer-row {
+  border-bottom: 0 !important;
+}
+
+body.oa-a11y-dark .oa-prayer-card-button:hover,
+body.oa-a11y-dark .oa-prayer-card-button:focus-visible {
+  background: rgba(240, 198, 111, .035) !important;
+}
+
+/* The month/year label should read as a gold liturgical accent rather than
+   muted secondary text. Applies to both Greek and Russian calendars. */
+body.oa-a11y-dark.app-calendar-page #month-label,
+body.oa-a11y-dark.app-calendar-page .month-nav #month-label,
+body.oa-a11y-dark.app-calendar-page .month-nav .chip {
+  background: transparent !important;
+  color: #f0c66f !important;
+  border-color: transparent !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+}
+
+body.oa-a11y-dark.app-calendar-page .month-nav button {
+  color: #f0c66f !important;
+  border-color: rgba(240, 198, 111, .12) !important;
+}
+
+body.oa-a11y-dark.app-calendar-page .month-nav button:hover,
+body.oa-a11y-dark.app-calendar-page .month-nav button:focus-visible {
+  color: #f7d99a !important;
+  border-color: rgba(240, 198, 111, .28) !important;
+}
+
+
+/* =========================================================
+   Dark mode, consistent page-surface blending across the site
+   ========================================================= */
+
+/* Content surfaces merge into the same liturgical background everywhere. */
+body.oa-a11y-dark .oa-page,
+body.oa-a11y-dark .app-main,
+body.oa-a11y-dark .oa-main,
+body.oa-a11y-dark .oa-content,
+body.oa-a11y-dark .oa-content-section,
+body.oa-a11y-dark .oa-section,
+body.oa-a11y-dark .oa-simple-section,
+body.oa-a11y-dark .oa-feature-grid,
+body.oa-a11y-dark .oa-feature-card,
+body.oa-a11y-dark .oa-feature-card-body,
+body.oa-a11y-dark .oa-library,
+body.oa-a11y-dark .oa-library-grid,
+body.oa-a11y-dark .oa-library-card,
+body.oa-a11y-dark .oa-library-card-body,
+body.oa-a11y-dark .oa-track-group,
+body.oa-a11y-dark .oa-track,
+body.oa-a11y-dark .oa-listen-page section,
+body.oa-a11y-dark .oa-audio-hero,
+body.oa-a11y-dark .oa-audio-hero-refined,
+body.oa-a11y-dark .reader-page,
+body.oa-a11y-dark .reader-header,
+body.oa-a11y-dark .reader-shell,
+body.oa-a11y-dark .reader-status,
+body.oa-a11y-dark .book-stage,
+body.oa-a11y-dark .text-reader,
+body.oa-a11y-dark .today-panel,
+body.oa-a11y-dark .right-panel,
+body.oa-a11y-dark .right-panel section,
+body.oa-a11y-dark .readings-panel,
+body.oa-a11y-dark .prayers-panel,
+body.oa-a11y-dark .reading-card,
+body.oa-a11y-dark .calendar-prayer-gateway,
+body.oa-a11y-dark .oa-prayer-grid,
+body.oa-a11y-dark .oa-prayer-row,
+body.oa-a11y-dark .oa-prayer-card,
+body.oa-a11y-dark .oa-prayer-card-button,
+body.oa-a11y-dark .page-text-content {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Repeated rows should not look boxed in dark mode. */
+body.oa-a11y-dark .oa-prayer-row,
+body.oa-a11y-dark .oa-track,
+body.oa-a11y-dark .calendar-prayer-links a,
+body.oa-a11y-dark .reading-card,
+body.oa-a11y-dark .oa-feature-card {
+  border-top-color: transparent !important;
+  border-bottom-color: transparent !important;
+}
+
+/* Subtle hover only, no permanent darker panels. */
+body.oa-a11y-dark .oa-prayer-card-button:hover,
+body.oa-a11y-dark .oa-prayer-card-button:focus-visible,
+body.oa-a11y-dark .oa-track:hover,
+body.oa-a11y-dark .oa-track:focus-within,
+body.oa-a11y-dark .oa-feature-card:hover,
+body.oa-a11y-dark .oa-feature-card:focus-within {
+  background: rgba(240, 198, 111, .035) !important;
+}
+
+/* Bible surroundings blend in, but the actual reader controls remain distinct. */
+body.oa-a11y-dark.app-bible-page .book-shell,
+body.oa-a11y-dark.app-bible-page .pdf-page,
+body.oa-a11y-dark.app-bible-page canvas {
+  box-shadow: none !important;
+}
+
+body.oa-a11y-dark .reader-toolbar {
+  background: rgba(33, 24, 22, .72) !important;
+  border-color: rgba(240, 198, 111, .07) !important;
+}
+
+/* Form controls remain visible but understated. */
+body.oa-a11y-dark .oa-search,
+body.oa-a11y-dark .oa-filter-chip {
+  background: rgba(33, 24, 22, .58) !important;
+  border-color: rgba(240, 198, 111, .07) !important;
+}
+
+/* Functional overlays stay distinct from page content. */
+body.oa-a11y-dark .oa-accessibility-panel,
+body.oa-a11y-dark .oa-a11y-language-menu,
+body.oa-a11y-dark .oa-player,
+body.oa-a11y-dark .oa-sleep-panel {
+  background: #211816 !important;
+  border-color: rgba(240, 198, 111, .12) !important;
+  box-shadow: 0 16px 38px rgba(0,0,0,.32) !important;
+}
+
+
+/* =========================================================
+   Dark mode final seamless surfaces
+   Calendar shell + global navigation
+   ========================================================= */
+
+/* Calendar pages: remove the remaining boxed shell/background so the whole
+   calendar blends into the same dark liturgical page background. */
+body.oa-a11y-dark.app-calendar-page .app-shell,
+body.oa-a11y-dark.app-calendar-page .app-main,
+body.oa-a11y-dark.app-calendar-page .calendar-layout,
+body.oa-a11y-dark.app-calendar-page .calendar-content,
+body.oa-a11y-dark.app-calendar-page .calendar-page,
+body.oa-a11y-dark.app-calendar-page .calendar-main,
+body.oa-a11y-dark.app-calendar-page .today-panel,
+body.oa-a11y-dark.app-calendar-page .right-panel,
+body.oa-a11y-dark.app-calendar-page .right-panel > section,
+body.oa-a11y-dark.app-calendar-page .readings-panel,
+body.oa-a11y-dark.app-calendar-page .prayers-panel,
+body.oa-a11y-dark.app-calendar-page .calendar-prayer-gateway {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Any calendar wrapper that still carries an inherited surface colour should
+   explicitly use the body background instead of a darker panel colour. */
+body.oa-a11y-dark.app-calendar-page .content-grid,
+body.oa-a11y-dark.app-calendar-page .calendar-grid,
+body.oa-a11y-dark.app-calendar-page .main-grid {
+  background: transparent !important;
+}
+
+/* Global navigation: match light mode's seamless appearance. */
+body.oa-a11y-dark .oa-dock {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+body.oa-a11y-dark .oa-dock-link,
+body.oa-a11y-dark .oa-dock-link + .oa-dock-link {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+body.oa-a11y-dark .oa-dock-link.is-active {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: #f0c66f !important;
+}
+
+body.oa-a11y-dark .oa-dock-link:hover,
+body.oa-a11y-dark .oa-dock-link:focus-visible {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: #f6d994 !important;
+}
+
+@media (min-width: 1120px) {
+  body.oa-a11y-dark .oa-dock {
+    background: transparent !important;
+  }
+}
+
+@media (max-width: 1119px) {
+  body.oa-a11y-dark .oa-dock {
+    background: rgba(18, 13, 12, .96) !important;
+    border: 0 !important;
+    border-top: 0 !important;
+    box-shadow: none !important;
+  }
+}
+
+
+/* =========================================================
+   Dark calendar page background correction
+   ========================================================= */
+
+body.oa-a11y-dark.app-calendar-page {
+  background: #17110f !important;
+  background-color: #17110f !important;
+  background-image: none !important;
+  color: #f7f1e9 !important;
+}
+
+/* The shell and content remain transparent over the dark page background. */
+body.oa-a11y-dark.app-calendar-page .app-shell,
+body.oa-a11y-dark.app-calendar-page .calendar-layout,
+body.oa-a11y-dark.app-calendar-page .calendar-content,
+body.oa-a11y-dark.app-calendar-page .calendar-page,
+body.oa-a11y-dark.app-calendar-page .calendar-main,
+body.oa-a11y-dark.app-calendar-page .content-grid,
+body.oa-a11y-dark.app-calendar-page .calendar-grid,
+body.oa-a11y-dark.app-calendar-page .main-grid,
+body.oa-a11y-dark.app-calendar-page .today-panel,
+body.oa-a11y-dark.app-calendar-page .right-panel,
+body.oa-a11y-dark.app-calendar-page .right-panel > section {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Keep the already-approved seamless navigation treatment. */
+body.oa-a11y-dark .oa-dock,
+body.oa-a11y-dark .oa-dock-link,
+body.oa-a11y-dark .oa-dock-link.is-active {
+  border: 0 !important;
+  box-shadow: none !important;
 }
