@@ -3,11 +3,6 @@ window.ORTHODOX_DAILY_PRAYERS = [
     "category": "Morning Prayers",
     "prayers": [
       {
-        "title": "The Trisagion Prayer",
-        "text": "Holy God! Holy Mighty! Holy Immortal! Have mercy on us. Holy God! Holy Mighty! Holy Immortal! Have mercy on us. Holy God! Holy Mighty! Holy Immortal! Have mercy on us. Glory to the Father, and to the Son, and to the Holy Spirit, now and ever and unto ages of ages. Amen. O most Holy Trinity, have mercy on us. O Lord, cleanse us from our sins. O Master, pardon our transgressions. O Holy One, visit and heal our infirmities, for Your Name's sake. Lord, have mercy. Lord, have mercy. Lord have mercy. Glory to the Father, and to the Son, and to the Holy Spirit, now and ever and unto ages of ages. Amen",
-        "source": "Existing library, proofread against supplied prayer books"
-      },
-      {
         "title": "Troparia to the Holy Trinity",
         "text": "Having arisen from sleep, we fall down before Thee, O Blessed One, and sing to Thee, O Mighty One, the Angelic Hymn: Holy, holy, holy art Thou, O God. Through the Theotokos have mercy on us. Glory... From my bed and sleep Thou hast raised me: O Lord, enlighten my mind and my heart, and open my lips that I may praise Thee, O Holy Trinity: Holy, holy, holy art Thou, O God. Through the Theotokos have mercy on us. Both now... Suddenly the Judge shall come, and the deeds of each shall be revealed: but with fear we cry out in the middle of the night: Holy, holy, holy art Thou, O God. Through the Theotokos have mercy on us. Lord have mercy. 12x",
         "source": "Existing library, proofread against supplied prayer books"
@@ -18,19 +13,9 @@ window.ORTHODOX_DAILY_PRAYERS = [
         "source": "Existing library, proofread against supplied prayer books"
       },
       {
-        "title": "The Creed (Nicene-Constantinopolitan)",
-        "text": "I believe in one God, the Father Almighty, Maker of Heaven and Earth and of all things visible and invisible. And in one Lord Jesus Christ, the Son of God, the only-begotten, begotten of the Father before all ages. Light of light; true God of true God; begotten, not made; of one essence with the Father, by Whom all things were made; Who for us men and for our salvation came down from Heaven, and was incarnate of the Holy Spirit and the Virgin Mary, and became man. And He was crucified for us under Pontius Pilate, and suffered, and was buried. And the third day He arose again, according to the Scriptures, and ascended into Heaven, and sits at the right hand of the Father; and He shall come again with glory to judge the living and the dead, Whose Kingdom shall have no end. And in the Holy Spirit, the Lord, the Giver of Life, Who proceeds from the Father, Who with the Father and the Son together is worshipped and glorified, Who spoke by the prophets. In one Holy, Catholic, and Apostolic Church. I acknowledge one baptism for the remission of sins. I look for the resurrection of the dead and the life of the world to come. Amen",
-        "source": "Existing library, proofread against supplied prayer books"
-      },
-      {
         "title": "A Morning Prayer of St. Basil the Great",
         "text": "By Saint Basil The Great We bless Thee, most high God and Lord of mercies, who ever dost great and unfathomable things for us, glorious and awesome things without number. Thou givest sleep for the repose of our frailty, relieving the labors of our overburdened flesh. We thank Thee for not destroying us in our lawlessness. Instead, Thou hast shown Thy usual love for mankind and raised us, as we lay in despair, to glorify Thy power. Therefore we implore Thy boundless goodness: enlighten our thoughts and eyes and awaken our minds from the heavy sleep of laziness. Open our lips and fill them with Thy praise, that we may unwaveringly hymn and confess Thee, the God glorified in all and by all, the Father without beginning, with Thine only begotten Son and Thine All- holy and good and life-giving Spirit, now and ever and unto ages of ages. Amen",
         "source": "Existing library, proofread against supplied prayer books"
-      },
-      {
-        "title": "A Morning Prayer",
-        "text": "Arising from sleep, I thank You, O all-holy Trinity, for in Your great goodness and longsuffering patience, You have not turned Your anger upon me, a lazy sinner, nor have You let me perish in my transgressions, but have dealt with me according to Your love for mankind. You have lifted me from my despair, that I may be vigilant and glorify Your might. Now, therefore, illumine the eyes of my mind and open my mouth that I may learn Your words, understand Your precepts, and do Your will; thus I will sing to You wholeheartedly and praise Your all-holy name of the Father and of the Son and of the Holy Spirit, now and ever and unto ages of ages. Amen",
-        "source": "A Book of Prayers"
       },
       {
         "title": "The Morning Prayer of the Optina Elders",
@@ -81,11 +66,6 @@ window.ORTHODOX_DAILY_PRAYERS = [
         "title": "Tenth Prayer to the Most Holy Theotokos",
         "text": "To The Most Holy Theotokos O most holy Theotokos, my Lady, through thy holy and all- powerful prayers, turn away from me, thy humble and unworthy servant, despair, forgetfulness, unreasonableness, indifference, and all unclean, evil, and blasphemous thoughts from my wretched heart and darkened mind. Extinguish the flame of my passions, for I am poor and wretched. Deliver me from my numerous and wicked memories and fantasies. Free me from all evil acts, for thou art blessed by all generations, and thy most honorable name is glorified unto ages of ages. Amen. Rejoice, O Virgin Theotokos, Mary full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, for thou hast borne the Savior of our souls",
         "source": "Orthodox Daily Prayers"
-      },
-      {
-        "title": "Prayer of the Last Elders of Optina",
-        "text": "This prayer may be said at the end of the morning prayers outside of Great Lent. O Lord, grant that I may meet all that this coming day brings me with spiritual tranquility. Grant that I may fully surrender myself to Thy holy will. At every hour of this day, direct and support me in all things. Whatsoever news may reach me in the course of the day, teach me to accept it with a calm soul and the firm conviction that all is subject to Thy holy will. Direct my thoughts and feelings in all my words and actions. In all unexpected occurrences, do not let me forget that all is sent down from thee. Grant that I may deal straightforwardly and wisely with every member of my family, neither embarrassing nor saddening anyone. O Lord, grant me the strength to endure the fatigue of the coming day and all the events that take place during it. Direct my will and teach me to pray, to believe, to hope, to be patient, to forgive, and to love. Amen",
-        "source": "Orthodox Daily Prayers"
       }
     ]
   },
@@ -93,23 +73,8 @@ window.ORTHODOX_DAILY_PRAYERS = [
     "category": "Evening Prayers",
     "prayers": [
       {
-        "title": "The Trisagion Prayer",
-        "text": "Holy God! Holy Mighty! Holy Immortal! Have mercy on us. Holy God! Holy Mighty! Holy Immortal! Have mercy on us. Holy God! Holy Mighty! Holy Immortal! Have mercy on us. Glory to the Father, and to the Son, and to the Holy Spirit, now and ever and unto ages of ages. Amen. O most Holy Trinity, have mercy on us. O Lord, cleanse us from our sins. O Master, pardon our transgressions. O Holy One, visit and heal our infirmities, for Your Name's sake. Lord, have mercy. Lord, have mercy. Lord have mercy. Glory to the Father, and to the Son, and to the Holy Spirit, now and ever and unto ages of ages. Amen",
-        "source": "Existing library, proofread against supplied prayer books"
-      },
-      {
         "title": "Troparia of Thanksgiving",
         "text": "Now that the day has come to a close, I thank thee, O Lord, and I ask that the evening with the night may be sinless; grant this to me, O Savior, and save me. Glory to the Father, and to the Son, and to the Holy Spirit. Now that the day hath passed, I glorify thee, O Master, and I ask that the evening, with the night, may be without offence; grant this to me, O Savior, and save me. Both now and ever, and unto ages of ages. Amen. Now that the day hath run its course, I praise thee, O Holy One, and I ask that the evening with the night may be undisturbed; grant this to me, O Savior, and save me. Lord, have mercy. (12 times)",
-        "source": "Existing library, proofread against supplied prayer books"
-      },
-      {
-        "title": "A Prayer for Forgiveness",
-        "text": "O Lord our God, if during this day I have sinned, whether in word or deed or thought, forgive me all, for thou art good and lovest mankind. Grant me peaceful and undisturbed sleep, and deliver me from all influence and temptation of the evil one. Raise me up again in proper time that I may glorify thee; for thou art blessed, with thine Only-begotten Son and thine All-holy Spirit, now and ever, and unto ages of ages. Amen. The Creed: I believe in one God, the Father Almighty, Maker of Heaven and Earth and of all things visible and invisible. And in one Lord Jesus Christ, the Son of God, the only-begotten, begotten of the Father before all ages. Light of light; true God of true God; begotten, not made; of one essence with the Father, by Whom all things were made; Who for us men and for our salvation came down from Heaven, and was incarnate of the Holy Spirit and the Virgin Mary, and became man. And He was crucified for us under Pontius Pilate, and suffered, and was buried. And the third day He arose again, according to the Scriptures, and ascended into Heaven, and sits at the right hand of the Father; and He shall come again with glory to judge the living and the dead, Whose Kingdom shall have no end. And in the Holy Spirit, the Lord, the Giver of Life, Who proceeds from the Father, Who with the Father and the Son together is worshipped and glorified, Who spoke by the prophets. In one Holy, Catholic, and Apostolic Church. I acknowledge one baptism for the remission of sins. I look for the resurrection of the dead and the life of the world to come. Amen",
-        "source": "Existing library, proofread against supplied prayer books"
-      },
-      {
-        "title": "Prayer of the Hours",
-        "text": "O Christ our God, who at all times and in every hour, in heaven and on earth, art worshipped and glorified; who art long-suffering, merciful and compassionate; who lovest the just and showest mercy upon the sinner; who callest all to salvation through the promise of blessings to come; O Lord, in this hour receive our supplications, and direct our lives according to thy commandments. Sanctify our souls, hallow our bodies, correct our thoughts, cleanse our minds; deliver us from all tribulation, evil and distress. Encompass us with thy holy Angels, that guided and guarded by them, we may attain to the unity of the faith and to the knowledge of thine unapproachable glory, for thou art blessed unto ages of ages. Amen. [Here may be added your own private devotions and intercessions, using your own words or the Occasional Prayers. When you have finished, conclude with this prayer:] Through the prayers of our holy Fathers, Lord Jesus Christ our God, have mercy upon us and save us. Amen. [As you lie down to sleep, say:]",
         "source": "Existing library, proofread against supplied prayer books"
       },
       {
@@ -126,16 +91,6 @@ window.ORTHODOX_DAILY_PRAYERS = [
         "title": "A Night Prayer, Preparing for Sleep",
         "text": "O Lord, God our Father, if during this day I have sinned in word, deed, or thought, forgive me in Your goodness and love. Grant me peaceful sleep; protect me from all evil and awaken me in the morning that I may glorify you, Heavenly Father, together with Your Son and Your Holy Spirit, now and ever and unto ages of ages. Amen",
         "source": "A Book of Prayers"
-      },
-      {
-        "title": "Prayers Just Before Going to Sleep",
-        "text": "Into Your hands, O Lord Jesus Christ, I commend my spirit and body; bless me, save me, and grant me eternal life. Amen. Through the prayers of our Holy Fathers, O Lord Jesus Christ our God, have mercy upon us and save us. Amen",
-        "source": "A Book of Prayers"
-      },
-      {
-        "title": "Prayer of St. Macarius the Great to God the Father",
-        "text": "O eternal God and King of all creation, who hast granted me to arrive at this hour, forgive me the sins that I have committed today in thought, word, and deed, and cleanse, O Lord, my humble soul from all defilement of flesh and spirit. And grant me, O Lord, to pass the sleep of this night in peace, that when I rise from my bed, I may please Thy most holy Name all the days of my life and conquer my flesh and the fleshless foes that war with me. And deliver me, O Lord, from vain and frivolous thoughts, and from evil desires which defile me. For Thine is the kingdom, the power, and the glory, of the Father, Son, and Holy Spirit, now and ever and unto ages of ages. Amen",
-        "source": "Orthodox Daily Prayers"
       },
       {
         "title": "Prayer of St. Antioch to Christ",
@@ -198,23 +153,8 @@ window.ORTHODOX_DAILY_PRAYERS = [
         "source": "Existing library, proofread against supplied prayer books"
       },
       {
-        "title": "Prayer Before a Journey",
-        "text": "O Lord Jesus Christ, our God and Savior, after Your Resurrection You traveled with Your disciples, Luke and Cleopas, on the road to Emmaus and set their hearts on fire with Your grace. Travel also with us and gladden our hearts with Your presence. We know, O Lord, that we are but humble pilgrims on this earth, seeking the citizenship which is in heaven. During our journey surround us with Your holy angels and keep us safe from seen and unseen dangers. Grant that we may carry out our plans and fulfill our expectations according to Your will. Help us to see the beauty of creation and to comprehend the wonder of Your truth in all things. For You are the Way, the Truth and the Life, and to You we give thanks, praise and glory forever. Amen",
-        "source": "Existing library, proofread against supplied prayer books"
-      },
-      {
-        "title": "A Prayer Before Any Work",
-        "text": "O Lord Jesus Christ, the only-begotten Son of the eternal Father, You have said, \"Without me you can do nothing.\" In faith I embrace Your words, O Lord, and bow before Your goodness. Help me to complete the work that I am about to begin, for Your own glory: In the Name of the Father, and of the Son, and of the Holy Spirit. Amen",
-        "source": "A Book of Prayers"
-      },
-      {
         "title": "A Prayer After Any Work",
         "text": "You, O Christ, are Yourself the fulfillment of all good things. Fill my soul with joy and gladness, and save me, for You are all merciful",
-        "source": "A Book of Prayers"
-      },
-      {
-        "title": "A Prayer Before Traveling",
-        "text": "O Lord Jesus Christ, our God and Savior, after Your Resurrection You traveled with Your disciples, Luke and Cleopas, on the road to Emmaus and set their hearts on fire with Your grace. Travel also with us and gladden our hearts with Your presence. We know, O Lord, that we are but humble pilgrims on this earth, seeking the citizenship which is in heaven. During our journey surround us with Your holy angels and keep us safe from seen and unseen dangers. Grant that we may carry out our plans and fulfill our expectations according to Your will. Help us to see the beauty of creation and to comprehend the wonder of Your truth in all things. For You are the Way, the Truth and the Life, and to You we give thanks, praise and glory forever. Amen",
         "source": "A Book of Prayers"
       },
       {
@@ -223,25 +163,15 @@ window.ORTHODOX_DAILY_PRAYERS = [
         "source": "Orthodox Daily Prayers"
       },
       {
-        "title": "Prayer for Those About to Journey by Land",
-        "text": "O Lord Jesus Christ our God, the true and living way, who didst deign to journey with thy foster-father Joseph and thine all-immaculate Virgin Mother into Egypt, and didst accompany Luke and Cleopas to Emmaus: We humbly pray thee, O all-holy Master, by thy grace to accompany now this thy servant. And send unto this servant, as unto thy servant Tobias, a Guardian Angel, guiding, preserving and delivering from every evil assault of enemies, both visible and invisible; directing unto the fulfilment of thy commandments; preserving in peace, happiness and health; and bringing home again in safety and tranquility. And grant that all good intentions may be fulfilled unto thy good pleasure, favorably to thy glory. For thine it is to show mercy and to save us, and unto thee we ascribe glory, together with thy Father who is from everlasting, and thine all-holy, and good, and life-giving Spirit, now and ever, and unto ages of ages. Amen",
-        "source": "A Pocket Prayer Book for Orthodox Christians"
-      },
-      {
-        "title": "Prayer for Those About to Journey by Water or by Air",
-        "text": "O Master, Lord Jesus Christ our God, who didst walk upon the waters as upon dry land, and didst deign to have thy holy Disciples and Apostles as thy fellow-voyagers in the ship; and didst rebuke the stormy wind and command the waves of the sea to be still: Be pleased now also, we humbly pray thee, O Saviour, to travel with this thy servant, allaying every unfavorable wind and tempest; and raise up special and timely winds for a successful voyage, being thyself ever a pilot and a saving, untempestuous and tranquil haven. And as thou didst save Peter from drowning, so also in sovereign wise deliver this thy servant from all assaults of enemies, both visible and invisible, and from calamity, distress and fear, by thy Right Hand omnipotent. And graciously vouchsafe that this servant may return home in peace, health and happiness, having accomplished the purpose of the journey. Do thou richly bestow thine inexhaustible grace upon all deeds and preserve the vessel whole and unharmed. For thou art the Saviour and the Deliverer, and the rich Giver of all good things, both spiritual and temporal, and unto thee we ascribe glory, to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto ages of ages. Amen",
-        "source": "A Pocket Prayer Book for Orthodox Christians"
+        "title": "Prayer Before Travel",
+        "text": "O Lord Jesus Christ our God, the true and living way, be Thou, O Master, my companion, guide, and guardian during my journey; deliver and protect me from all danger, misfortune, and temptation, that being so defended by Thy divine power I may have a peaceful and successful journey and arrive safely at my destination. For in Thee I put my trust and hope, and to Thee, together with Thine Eternal Father and the All-Holy Spirit, I ascribe all praise, honour, and glory, now and ever and unto ages of ages. Amen.",
+        "source": "User supplied"
       }
     ]
   },
   {
     "category": "Prayers in Preparation for Holy Communion",
     "prayers": [
-      {
-        "title": "A Prayer of St. Basil the Great",
-        "text": "O Master Christ our God, King of the ages, Maker of all things: I thank You for all the good things You have given me, especially for the communion with Your most pure and life-creating Mysteries. I pray You, O gracious Lover of Mankind: preserve me under Your protection, beneath the shadow of Your wings. Enable me, even to my last breath, to partake worthily and with a pure conscience of Your holy Things, for the remission of sins and unto life eternal. For You are the Bread of Life, the Fountain of Holiness, the Giver of all Good; and to You we give glory, with the Father and the Holy Spirit, now and ever, and unto ages of ages. Amen",
-        "source": "Existing library, proofread against supplied prayer books"
-      },
       {
         "title": "A Prayer of St. John of Damascus",
         "text": "O Lord and Master Jesus Christ, our God, who alone has power to forgive the sins of all, do You, O Good One who loves mankind, forgive all the sins that I have committed in knowledge or in ignorance, and make me worthy to receive without condemnation Your divine, glorious, pure, and life-giving Mysteries; not to punishment or to increase of sin; but to purification and sanctification and a promise of Your Kingdom and the Life to come; as a protection and a help to overthrow the adversaries, and to blot out my many sins. For You are a God of Mercy and compassion and love toward mankind, and to You we give glory together with the Father and the Holy Spirit; now and ever, and unto ages of ages. Amen",
@@ -273,41 +203,6 @@ window.ORTHODOX_DAILY_PRAYERS = [
         "source": "A Book of Prayers"
       },
       {
-        "title": "A Prayer of Saint John Chrysostom",
-        "text": "O Lord my God, I know that I am not worthy nor sufficiently pleasing that You should come under the roof of the house of my soul, for it is entirely desolate and fallen in ruin and You will not find in me a place worthy to lay Your head. But as You humbled Yourself from on high for our sake, so now humble Yourself to my lowliness. As You deigned to lie in a cavern, in a manger of dumb beasts, so now deign to enter in to the manger of my beastly soul, and into my soiled body. And as You did not disdain to enter and to eat with sinners in the house of Simon the leper, so now be pleased to enter into the house of my soul, humble and leprous and sinful. And as You did not cast out the prostitute, the sinful woman who came to touch You, so have compassion on me a sinner who comes to touch You. And As You did not abhor the kiss of her sin- stained and unclean mouth, do not abhor my mouth, worse stained and more unclean than hers, nor my stained and shamed and unclean lips, nor my still more impure tongue. But let the fiery coal of Your most pure Body and Your most precious Blood bring me sanctification, enlightenment and strengthening of my lowly soul and body, relief from the burden of my many transgressions, protection against every action of the devil, repulsion and victory over my wicked and evil habits, mortification of my passions, accomplishment of Your commandments, increase of Your divine grace, and inheritance of Your kingdom. For I do not come to You in presumption, O Christ my God, but made bold by Your unutterable goodness, lest I stray far away from Your flock, O Master, and become caught by the wolf of souls. Therefore I pray You, O Master, for You alone are holy, sanctify my soul and body, my mind and heart, my muscles and bones. Renew me entirely. Implant fear of You in my fleshly members and let Your sanctification never be removed from me. Be my helper and defender, guide my life in peace and make me worthy to stand at Your right hand with all Your saints. By the prayers and supplications of Your most pure Mother, of Your spiritual servants, the most pure angelic powers, and of all the saints who from all ages have been well pleasing to You. Amen",
-        "source": "A Book of Prayers"
-      },
-      {
-        "title": "A Prayer of Saint John of Damascus",
-        "text": "O Lord and Master Jesus Christ, our God, who alone has power to forgive the sins of all, do You, O Good One who loves mankind, forgive all the sins that I have committed in knowledge or in ignorance, and make me worthy to receive without condemnation Your divine, glorious, pure, and life-giving Mysteries; not to punishment or to increase of sin; but to purification and sanctification and a promise of Your Kingdom and the Life to come; as a protection and a help to overthrow the adversaries, and to blot out my many sins. For You are a God of Mercy and compassion and love toward mankind, and to You we give glory together with the Father and the Holy Spirit; now and ever, and unto ages of ages. Amen",
-        "source": "A Book of Prayers"
-      },
-      {
-        "title": "Another Prayer of Saint John of Damascus",
-        "text": "I stand before the gates of Your Temple, and yet I do not refrain from my evil thoughts. But do You, O Christ my God, who justified the publican, and had mercy on the Canaanite woman, and opened the gates of Paradise to the thief; open to me the compassion of Your love toward mankind, and receive me as I approach and touch You, like the sinful woman and the woman with the issue of blood; for the one, by embracing Your feet received the forgiveness of her sins, and the other by but touching the hem of Your garment was healed. And I, most sinful, dare to partake of Your whole Body. Let me not be consumed but receive me as You received them, and enlighten the perceptions of my soul, consuming the accusations of my sins; through the intercessions of Her that without stain or corruption gave You birth, and of the heavenly Powers; for You are blessed unto ages of ages. Amen",
-        "source": "A Book of Prayers"
-      },
-      {
-        "title": "Another Prayer of Saint John Chrysostom",
-        "text": "I believe, O Lord, and I confess that Thou art truly the Christ, the Son of the Living God, Who camest into the world to save sinners, of whom I am first. I believe also that this is truly Thine own most pure Body, and that this is truly Thine own precious Blood. Therefore I pray Thee: have mercy upon me and forgive my transgressions both voluntary and involuntary, of word and of deed, committed in knowledge or in ignorance. And make me worthy to partake without condemnation of Thy most pure Mysteries, for the remission of my sins, and unto life everlasting. Amen. Of Thy Mystical Supper, O Son of God, accept me today as a communicant; for I will not speak of Thy Mystery to Thine enemies, neither like Judas will I give Thee a kiss; but like the thief will I confess Thee: Remember me, O Lord in Thy Kingdom. May the communion of Thy Holy Mysteries be neither to my judgment, nor to my condemnation, O Lord, but to the healing of soul and body. Amen",
-        "source": "A Book of Prayers"
-      },
-      {
-        "title": "Prayer of St. Basil the Great I",
-        "text": "O Lord and Master, Jesus Christ, our God, Fountain of life and immortality, Creator of all things visible and invisible; Consubstantial and Co-eternal Son of the eternal Father, who in Thine exceeding great love didst become incarnate in the latter days, and was crucified for us ungrateful and wicked children, and by Thine own Blood didst renew our nature corrupted by sin: Do Thou, O Immortal King, receive me, a repentant sinner; incline Thine ear unto me and hear my prayer. I have sinned, O Lord, I have sinned against heaven and before Thee, and I am not worthy to lift up my eyes to the majesty of Thy glory, for I have affronted Thy goodness, and broken Thy commandments, and disobeyed Thy laws. But Thou, O Lord most loving, long-suffering and merciful, hast not given me over to perish in my sins, but dost ever await my return. For, O Thou who lovest mankind, Thou hast said, by Thy Prophet, rather that he should turn from his wickedness and live. Thou dost not desire, O Master, to destroy the works of Thy hands or that they should perish, but willest that all men should be saved and come to the knowledge of the Truth. Wherefore I, although unworthy both of heaven and of earth and of this temporary life, even I, a wretched sinner who had given myself over to every evil desire, despair not of salvation, though I have been wholly subject to sin, a slave to passion, and have defiled Thine image within me, who am Thy creation and Thy work; but trusting in Thine infinite compassion, draw nigh unto Thee. Receive me, O Lord, Thou that lovest mankind, as Thou didst receive the sinful woman, the thief, the publican and the prodigal son. Take away the heavy burden of my sins, O Thou that takest away the sins of the world, and healest the infirmities of men, and callest all that are weary and heavy-laden to Thyself and givest them rest; Thou that earnest not to call the righteous but sinners to repentance, cleanse Thou me from all stain of body and soul and teach me to fulfill holiness in Thy fear, that with the witness of my conscience pure, I may receive a portion of Thy Holy Gifts, and be united to Thy Holy Body and Precious Blood, and my have Thee, with Thy Father and Thy Holy Spirit, dwelling and abiding in me. And grant, O Lord Jesus Christ, my God, that the partaking of Thy precious and Life-giving Mysteries may not be to my condemnation, nor may not through the weakness of my soul and body be received unworthily; but grant that, even unto my last breath, I may partake of a portion of Thy Holy Gifts without condemnation, unto the Communion of Thy Holy Spirit, as a preparation for eternal Life and for a good defense at Thy dread Judgment Seat; so that I, together with all Thine elect, may also receive those incorruptible good things which Thou hast prepared for them that love Thee, O Lord; in whom Thou art glorified forever. Amen",
-        "source": "Orthodox Daily Prayers"
-      },
-      {
-        "title": "Prayer of St. Basil the Great II",
-        "text": "O Lord, I know that I am unworthy to receive Thy Holy Body and Precious Blood; I know that I am guilty, and that I eat and drink condemnation to myself, not discerning the Body and Blood of Christ my God. But trusting in Thy loving-kindness I come unto Thee who hast said, \"He that eateth My Body and drinketh My Blood shall dwell in Me and I in him.\" Therefore, O Lord, have compassion on me and make not an example of me, Thy sinful servant. But do unto me according to Thy great mercy, and grant that these Holy Gifts may be for me unto the healing, purification, enlightenment, protection, salvation and sanctification of my soul and body, and to the expulsion of every evil imagination, sinful deed or work of the Devil. May they move me to reliance on Thee and to love Thee always to the increase of virtue, to the keeping of Thy Commandments, to the communion of the Holy Spirit, and as a good defense before Thy dread Judgment Seat, and for Life Eternal. Amen",
-        "source": "Orthodox Daily Prayers"
-      },
-      {
-        "title": "Prayer of St. John Chrysostom I",
-        "text": "O Lord my God, I know that I am not worthy nor sufficient that Thou shouldest enter under my roof into the habitation of my soul, for it is all deserted and in ruins, and Thou hast not a fitting place in me to lay Thy head. But as from the heights of Thy glory Thou didst humble Thyself, so now bear me in my humility; as Thou didst deign to lie in a manger in a cave, so deign now also to come into the manger of my mute soul and corrupt body. As Thou didst not refrain from entering into the house of Simon the leper, or shrink from eating there with sinners, so also vouchsafe to enter the house of my poor soul, all leprous and full of sin. Thou didst not reject the sinful woman who ventured to draw near to touch Thee, so also have pity on me, a sinner, approaching to touch thee. And grant that I may partake of Thine All-holy Body and Precious Blood for the sanctification, enlightenment and strengthening of my weak soul and body; for the relief from the burden of my many sins; for my preservation against all the snares of the devil; for victory over all my sinful and evil habits; for the mortification of my passions; for obedience to Thy Commandments; for growth in Thy divine Grace and for the inheritance of Thy Kingdom. For it is not with careless heart that I approach thee, O Christ my God, but I come trusting in Thine infinite goodness, and fearing lest I may be drawn afar from Thee and become the prey of the wolf of souls. Wherefore, I pray thee, O Master, who alone art holy, that Thou wouldst sanctify my soul and body, my mind and heart and reins, and renew me entirely. Implant in my members the fear of thee, be Thou my Helper and Guide, directing my life in the paths of peace, and make me worthy to stand at Thy Right Hand with Thy Saints; through the prayers and intercessions of Thine immaculate Mother, of Thy Bodiless Servitors, of the immaculate Powers, and of all the Saints who from all ages have been well-pleasing unto thee. Amen",
-        "source": "Orthodox Daily Prayers"
-      },
-      {
         "title": "Prayer of St. John Chrysostom II",
         "text": "O Lord and Master, I am not worthy that Thou shouldest come under the roof of my soul; but that Thou desirest, O Lover of mankind, to dwell in me, I make bold to draw near. Thou biddest me to open which Thou alone hast made, and Thou dost enter with Thy love for man. Thou dost enter and enlighten my darkened reasoning. I believe that Thou wilt do so. For Thou didst not turn from the harlot when she came to Thee with tears. Neither didst Thou reject the publican who repented, nor the thief when he acknowledged Thy kingdom. Nor didst Thou despise the persecutor when he was converted. But all who came to Thee in repentance Thou didst reckon among Thy friends, O Thou who alone art blessed, always, now and ever, and unto ages of ages. Amen",
         "source": "Orthodox Daily Prayers"
@@ -315,11 +210,6 @@ window.ORTHODOX_DAILY_PRAYERS = [
       {
         "title": "Prayer of St. John Chrysostom III",
         "text": "O Lord Jesus Christ, my God, absolve, remit, be gracious and forgive me, Thy sinful, unprofitable and unworthy servant, my sins, offenses and transgressions, by which from my youth even unto this present day and hour I have sinned against thee, in knowledge or in ignorance, whether of words or deeds, whether in thought or imagination, in my own counsels and in all my senses. And by the intercessions of her who bore Thee without seed, Mary, Thine all-immaculate and ever-virgin Mother, my only hope which maketh not ashamed, my protection and my salvation, vouchsafe that I may partake without condemnation of Thine immaculate, immortal, life-giving and dread mysteries, for the forgiveness of sins and unto life eternal, unto the sanctification, enlightenment, strength, healing and complete obliteration of my evil thoughts and imaginings and intents, of night fantasies and the evil spirits of darkness; for Thine is the kingdom and the power and the glory and the honor and the worship, with the Father and the Holy Spirit, now and ever, and unto ages of ages. Amen",
-        "source": "Orthodox Daily Prayers"
-      },
-      {
-        "title": "Prayer of St. John of Damascus",
-        "text": "O Lord and Master, Jesus Christ our God, who alone hath power to forgive the sins of men, do Thou, O Good One who lovest mankind, forgive all the sins that I have committed in knowledge or in ignorance, and make me worthy to receive without condemnation Thy divine, glorious, immaculate and life-giving Mysteries; not unto punishment or unto increase of sin; but unto purification, and sanctification and a promise of Thy Kingdom and the Life to come; as a protection and a help to overthrow the adversaries, and to blot out my many sins. For Thou art a God of mercy and compassion and love toward mankind, and unto Thee we ascribe glory together with the Father and the Holy Spirit, now and ever, and unto ages of ages. Amen",
         "source": "Orthodox Daily Prayers"
       },
       {
@@ -508,11 +398,6 @@ window.ORTHODOX_DAILY_PRAYERS = [
         "source": "Orthodox Daily Prayers"
       },
       {
-        "title": "A Prayer of Parents",
-        "text": "O God, our heavenly Father, who lovest mankind, and art most merciful and compassionate, have mercy upon Thy servants (Name those whom you wish to remember) for whom I humbly pray Thee, and commend to Thy gracious care and protection. Be Thou, O God, their guide and guardian in all their endeavors, lead them in the path of Thy truth, and draw them nearer to Thee, that they may lead a godly and righteous life in Thy love and fear; doing Thy will in all things. Give them grace that they may be temperate, industrious, diligent, devout and charitable. Defend them against the assaults of the enemy, and grant them wisdom and strength to resist all temptation and corruption of this life; and direct them in the way of salvation, through the merits of Thy Son, our Savior Jesus Christ, and the intercessions of His Holy Mother and Thy blessed saints. Amen",
-        "source": "Orthodox Daily Prayers"
-      },
-      {
         "title": "A Prayerful Sighing of Parents for Their Children",
         "text": "Lord Jesus Christ, Son of God, for the sake of the prayers of Thy Most Pure Mother, hearken unto me, Thine unworthy servant N. O Lord, govern in mercy my children, Thy servants N. Have mercy on them and save them, for Thy name's sake. O Lord, forgive them all their transgressions, voluntary and involuntary, that they may be perfected before Thee. O Lord, set them on the true path of Thy commandments and enlighten their minds with the Light of Christ unto salvation of their souls and the healing of their bodies. Bless them, O Lord, at home, at school, in their journeys and in every place of Thy dominion. Preserve and shelter them, O Lord, from flying bullets, arrows, the sword, poison and fire, from mortal wounds and sudden death. Guard them, O Lord, from all visible and invisible enemies, and from all danger, evil and misfortune. Heal them, O Lord, from all sickness, deliver them from every impurity, and lighten their spiritual sufferings. Grant them, O Lord, the grace of Thy Holy Spirit and a long life; grant them health and chastity in all piety and love, and to live in accord with all their neighbors, near and far. Multiply and strengthen them, O Lord, in mental ability and bodily strength, given to them by Thee. Bless them to lead a pious life and, if it is pleasing to Thee, grant them married life and honorable childbearing. For Thy name's sake, O Lord, give me, Thy sinful and unworthy servant, a parental blessing for my children and Thy servants, both in this present time, morning, noon and night, and also in Thine eternal, almighty and all-powerful Kingdom. Amen. O God, Maker of all creation, Thou hast made me worthy to be the mother of a family, and through Thy goodness hast bestowed children upon me; and so I dare to say: these children are Thine, for Thou hast given them being, hast infused them with an immortal soul, and hast raised them to life through baptism. And in accordance with Thy will Thou hast adopted them and received them into the bosom of Thy Church. Send down to me Thy gracious help in raising my children, for the glory of Thy name. Bestow on me patience and strength to do Thy will. Teach me to plant in their hearts the root of true wisdom - the fear of the Lord - that all their lives they may tremble at Thy words. Open to them the understanding of Thy law. Until the end of their days let them act with the sense that Thou art everywhere present. Plant in their hearts loathing for every transgression, that they may be pure in their designs. O Righteous Judge, who punishes children for the sins of their parents, punish not my children for my sins, but sprinkle them with the dew of Thy grace. O Heavenly Father, order the fate of my children according to Thy blessing, do not deprive them in this life of their daily bread, send down to them in due time all that is necessary for the acquisition of blessings in eternity. Be merciful to them, when they sin before Thee; look not upon the sins of their youth and ignorance; chastise them and have mercy on them, but turn not Thy face away from them. Turn not Thy face from them in the day of their tribulation, that they may not fall into temptations beyond their strength. Cover them with Thy mercy, that Thine Angel may walk with them and preserve them. Abandon not my children, O Lord, and give them that which is profitable for salvation. Amen",
         "source": "Orthodox Daily Prayers"
@@ -535,11 +420,6 @@ window.ORTHODOX_DAILY_PRAYERS = [
       {
         "title": "Prayer for Unborn Infants",
         "text": "Remember, O Lord, Lover of Mankind the souls of Thy departed servants, infants who died accidentally in the wombs of Orthodox mothers from an unknown cause, either from a difficult birth, or from some carelessness and who therefore did not receive the Mystery of Holy Baptism. Baptize them, O Lord, in the sea of Thy compassions, and save them by Thine inexpressible grace. Amen",
-        "source": "Orthodox Daily Prayers"
-      },
-      {
-        "title": "A Prayer of a Child",
-        "text": "Our Father who art in the heavens, bless my father and mother, my guardians, and those who are in authority over me, for their love and tender care for me, and the benefits I receive at their hands. Help me, I pray Thee, to be respectful and obedient to them in all things according to Thy will; and give me Thy grace to perform all my duties carefully and faithfully, to avoid undesirable company and influence, and resist all temptation that may come my way; that I may live a sober, righteous and godly life, ever praising Thee, and glorifying Thy Holy Name. Amen",
         "source": "Orthodox Daily Prayers"
       },
       {
@@ -575,11 +455,6 @@ window.ORTHODOX_DAILY_PRAYERS = [
       {
         "title": "A Prayer of Saint Philaret, Metropolitan of Moscow, Asking God to Meet Our Needs",
         "text": "My Lord, I know not what I ought to ask of You. You and You alone know my needs. You love me more than I am able to love You. O Father, grant to me, Your servant, all which I cannot ask. I dare not ask for a \"cross\", nor for consolation; I dare only to stand in Your presence. My heart is open to You. You see my needs of which I myself am unaware. Behold and lift me up. In Your presence I stand, awed and silenced by Your will and Your judgments, into which my mind cannot penetrate. To You I offer myself as a sacrifice. No other desire is mine but to fulfill Your will. Teach me how to pray. Pray Yourself within me. Amen",
-        "source": "A Book of Prayers"
-      },
-      {
-        "title": "A Prayer for the Acceptance of God's Will",
-        "text": "O Lord, I do not know what to ask of you. You know better than me what my needs are. You love more than I know how to love. Help me to see clearly my real needs which I do not see. I open my heart to you. Examine and reveal to me my faults and sins. I put all my trust in you. I have no other desire than to fulfill your will. Teach me how to pray. Pray in me. Amen",
         "source": "A Book of Prayers"
       },
       {
@@ -721,11 +596,6 @@ window.ORTHODOX_DAILY_PRAYERS = [
         "title": "A Prayer to Your Patron Saint",
         "text": "Pray unto God for me, O Holy Saint N., well-pleasing to God: for I turn unto Thee, who art the speedy helper and intercessor for my soul",
         "source": "Orthodox Daily Prayers"
-      },
-      {
-        "title": "A Prayer to Your Guardian Angel",
-        "text": "O Angel of Christ, holy guardian and protector of my soul and body, forgive me everything wherein I have offended thee every day of my life, and protect me from all influence and temptation of the Evil One. May I nevermore anger God by any sin. Pray for me to the Lord, that He may make me worthy of the grace of the All-holy Trinity, and of the Most Blessed Theotokos, and of all the Saints. Amen",
-        "source": "Orthodox Daily Prayers"
       }
     ]
   },
@@ -766,32 +636,12 @@ window.ORTHODOX_DAILY_PRAYERS = [
         "title": "A Prayer to the Theotokos",
         "text": "O most holy Lady Theotokos, the light of my darkened soul, my hope, my protection, my refuge, my rest, and my joy; I thank you, for you have permitted me, the unworthy, to be a partaker of the most pure Body and precious Blood of your Son. Give the light of understanding to the eyes of my heart, you that gave birth to the True Light. Enliven me who am deadened by sin, you that gave birth to the Fountain of Immortality. Have mercy on me, O loving Mother of the merciful God. Grant me compunction and contrition of heart, humility in my thoughts, and a release from the slavery of my own reasonings. And enable me, even to my last breath, to receive the sanctification of the most pure Mysteries, for the healing of soul and body. Grant me tears of repentance and confession, that I may glorify you all the days of my life, for you are blessed and most glorified forever. Amen",
         "source": "A Book of Prayers"
-      },
-      {
-        "title": "Anonymous Thanksgiving",
-        "text": "I thank thee, O Lord my God, that Thou hast not rejected me, a sinner, but hast vouchsafed me to become a communicant of Thy holy things. I thank Thee that Thou hast vouchsafed me, the unworthy, to partake of Thine immaculate and heavenly gifts. But, O Master who lovest mankind, who didst both die for us and rise again and didst bestow upon us these Thy dread and life-giving mysteries for the benefiting and sanctification of our souls and bodies: Grant that they may be for me also unto healing of soul and body, unto the averting of everything contrary thereto, unto the enlightenment of the eyes of my heart, unto the peace of my spiritual powers, unto faith unashamed, unto love unfeigned, unto increase of wisdom, unto the fulfillment of Thy commandments, unto growth in Thy divine grace and the attainment of Thy kingdom, that, preserved by them in Thy holiness, I may ever remember Thy grace and henceforth live not unto myself, but unto thee, our Master and Benefactor. And thus, when this life is ended in the hope of eternal life, I may attain unto everlasting rest, where the voice of those who keep festival is unceasing and the delight of those who behold the ineffable beauty of Thy countenance is boundless; for Thou art the true Desire and unutterable Joy of those who love thee, O Christ our God, and all creation hymneth Thee forever. Amen",
-        "source": "Orthodox Daily Prayers"
-      },
-      {
-        "title": "Prayer of Saint Basil the Great",
-        "text": "O Master, Christ our God, King of the ages and Maker of all things: I thank Thee for all the good things which Thou hast bestowed upon me and for this partaking of Thine immaculate and life-giving mysteries. Wherefore I pray thee, who art good and lovest mankind: Keep me under Thy protection and in the shadow of Thy wings; and grant unto me with a pure conscience and even unto my last breath to partake of Thy holy things unto forgiveness of sins and unto life everlasting. For Thou art the Bread of life, the Fountain of holiness, the Giver of good things, and unto Thee we ascribe glory, together with the Father and the Holy Spirit, now and ever, and unto ages of ages. Amen",
-        "source": "Orthodox Daily Prayers"
-      },
-      {
-        "title": "Prayer of St. Simeon the Translator",
-        "text": "O Thou who willingly dost give Thy flesh to me as food, Thou who art a fire consuming the unworthy: Consume me not, O my Creator, but rather pass through all my body parts, into all my joints, my reins, my heart. Cleanse my soul, and hallow Thou my thoughts. Make firm my knees and my bones likewise. Enlighten as one my five senses. Establish me wholly in Thy fear. Ever shelter me, guard and keep me from every soul-corrupting deed and word. Cleanse me, purify and control me. Adorn me, teach and enlighten me. Show me to be a dwelling-place of Thy Spirit and in no wise the dwelling-place of sin, that from me, Thy habitation, through the entrance of Thy communion, every evil deed and every passion may flee as from fire. As intercessors I bring to the all the sanctified, both the leaders of the bodiless powers, Thy Forerunner and Thy wise apostles and, besides these, Thine immaculate and pure Mother. Do Thou receive their prayers, O my Christ, who art compassionate, and make Thy servant to be a child of the light; for Thou alone, O good One, art the Sanctification and Splendor of our souls, and to Thee as God and Master, day by day, we all ascribe glory",
-        "source": "Orthodox Daily Prayers"
       }
     ]
   },
   {
     "category": "Seasonal Prayers",
     "prayers": [
-      {
-        "title": "The Lenten Prayer of Saint Ephrem",
-        "text": "O Lord and Master of my life, take from me the spirit of sloth, despair, lust of power, and idle talk. But give rather the spirit of chastity, humility, patience, and love to Your servant. Yes, O Lord and King, grant me to see my own transgressions, and not to judge my brother, for You are blessed, unto ages of ages. Amen",
-        "source": "A Book of Prayers"
-      },
       {
         "title": "The Paschal Troparion",
         "text": "Christ is risen from the dead, trampling down death by death, and upon those in the tombs bestowing life",
